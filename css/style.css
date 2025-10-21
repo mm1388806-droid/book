@@ -1,0 +1,68 @@
+body::selection{
+    color:rgb(53, 46, 40) ;
+    background-color: rgb(254, 194, 96);
+}
+h1{
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    font-weight: 500;
+    color: RGB(53, 46, 40);
+}
+.title{
+    border-bottom: 2px dotted rgb(53, 46, 40);
+    position: relative;
+
+}
+h2{
+    font-family: "Righteous", sans-serif;
+    font-size: 25px;
+    font-family: 500;
+    color: rgb(64, 165, 91);
+}
+h2 span{
+    color: rgb(180, 172, 74);
+}
+.btn1{
+    color: white;
+    background-color: rgb(187, 65, 32);
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    width: 150px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+.second{
+    border-bottom: 2px dotted rgb(53, 46, 40);
+}
+.btn2{
+    background-color: #9eb23b;
+    color: white;
+}
+.btn3{
+    background-color: red;
+    color: white;
+}
+body{
+    background-color: rgb(247, 236, 222);
+}
+tr{
+    display: table-row;
+}
+td{
+    display: table-cell !important;
+}
+.layer{
+    width: 250px;
+    height: 20px;
+    background-color: rgba(241, 189, 104, 0.301) ;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    transition: all 1s;
+}
+.layer:hover{
+    height: 50px;
+}

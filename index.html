@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarker</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="title">
+        <div class="layer">
+        </div>
+        <h1 class="text-center my-5">Bookmarker</h1>
+         
+    </div>
+</div>
+<div class="container second">
+   <h2 class="text-center py-5"> <i class="fa-solid fa-bookmark"></i>Bookmark your <span>favorite sites<i class="fa-solid fa-bookmark"></i></span></h2>
+    <lable for="bookname"><i class="fa-solid fa-bookmark"></i>Site Name</lable>
+    <br>
+    <input oninput="validateName()" class="form-control mb-3" id="bookname" required placeholder="Bookmark Name"/>
+    <lable for="url"><i class="fa-solid fa-link"></i>Site URL</lable>
+    <br>
+    <input oninput="validateUrl()" class="form-control mb-2" id="url" required placeholder="Website URL"/>
+    <button onclick="addbook()" type="submit" class="p-2 btn1">Submit</button>
+</div>
+
+
+
+
+
+
+
+
+<div class="container">
+    <div>
+        <table class="table mt-4 text-center bg-light" >
+          <thead>
+            <tr><th class="text-capitalize">index</th>
+            <th class="text-capitalize">Website Name</th>
+            <th class="text-capitalize">Visit</th>
+            <th class="text-capitalize">Delete</th>
+          </tr>
+          </thead>
+          <tbody id="bookdata">
+             
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/main.js"></script>    
+</body>
+</html>
